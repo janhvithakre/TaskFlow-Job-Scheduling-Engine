@@ -1,0 +1,8 @@
+{
+  "name": "TaskFlow — Fault-Tolerant Job Scheduling & Execution Engine",
+  "description": "Schedule intelligently. Execute reliably. Recover automatically. Enterprise job scheduling, priority queue execution, bounded worker pool monitoring, and exponential backoff fault recovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

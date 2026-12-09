@@ -1,0 +1,27 @@
+server:
+  port: ${PORT:8080}
+
+spring:
+  application:
+    name: taskflow-execution-engine
+  profiles:
+    active: ${SPRING_PROFILES_ACTIVE:h2}
+  jpa:
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: false
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+taskflow:
+  worker-pool-size: ${TASKFLOW_WORKER_POOL_SIZE:4}
+  max-active-jobs: ${TASKFLOW_MAX_ACTIVE_JOBS:250}
+  rate-limit-per-minute: ${TASKFLOW_RATE_LIMIT_PER_MINUTE:120}
+  scheduler-poll-interval-ms: 500
+  shutdown-await-seconds: 15
+  cors-allowed-origins: ${TASKFLOW_CORS_ALLOWED_ORIGINS:http://localhost:3000,http://localhost:5173}

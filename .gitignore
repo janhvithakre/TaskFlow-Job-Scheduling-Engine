@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+
+# Frontend/backend build output
+dist/
+build/
+coverage/
+backend/target/
+*.jar
+*.class
+
+# Environment files and local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+*.key
+
+# IDE/editor caches
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# AI Studio/internal metadata
+.aistudio/
+.tmp/
+tmp/
+temp/
+**/.tempmediaStorage/
+
+# Logs and temporary files
+*.log
+*.pid
+*.seed
+*.tmp
+*.bak
+*.swp
